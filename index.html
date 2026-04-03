@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart Search Bar</title>
+    <style>
+        .header{
+            text-align: center;
+            color: #2874f0;
+        }
+        .search-container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 50px;
+        }   
+        .input-box{
+            width: 400px;
+            height: 30px;
+            font-size: 16px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="header">Flipkart Search Bar</h1>
+    <div class="search-container">
+        <div> Using debounce to make lesser api calls and making it efficient</div>
+        <input type="text" placeholder="Search your needs (and wants)" onkeyup="solutionFunc()" class="input-box">        
+    </div>
+    <script src="app.js"></script>
+    
+</body>
+</html>
